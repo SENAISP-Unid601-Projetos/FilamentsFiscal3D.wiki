@@ -14,7 +14,7 @@
 
 ### Usuario independente tendo todas as funcionalidades:
 - login
-- Claculadora de custo da peça
+- Calculadora de custo da peça
 - Calculadora de custo de energia 
 - Calculadora de custo de horas trabalhadas
 - PayBack
